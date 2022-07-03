@@ -1,0 +1,1 @@
+Consider having the store take in the path in its constructor. Then you can just instantiate it once as e.g. the Friend store and then add and remove from it. You could also move the generic typing up to the class level since it doesn't change across method calls. Then you can just call friendStore.write(friend)
