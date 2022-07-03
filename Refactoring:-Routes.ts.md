@@ -1,0 +1,2 @@
+Maybe you could look at a way of getting the main function down to always retrieving a controller and have that do all the logic - even for base directory and not found?
+It would be good to get this file down to just one level of abstraction, I think. It basically interprets the route and hands off to a controller. We can push everything to do with status codes and building responses, down to the controller level.
